@@ -130,6 +130,7 @@ const config = {
         logo: {
           alt: 'Selva Logo',
           src: 'selva-logo-full.png',
+          srcDark: 'selva-logo-full-dark.png',
         },
         items: [
           {
